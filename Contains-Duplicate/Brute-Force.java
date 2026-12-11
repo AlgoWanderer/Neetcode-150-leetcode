@@ -13,3 +13,5 @@ class Solution {
     }
 }
 
+//Time Complexity: O(n²) because of the two nested loops
+//Space Complexity: O(1) because we are not using additional data strctures
