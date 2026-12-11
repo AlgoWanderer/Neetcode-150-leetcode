@@ -13,3 +13,6 @@ class Solution {
         return false; //If it does not contain the duplicate, return false
     }
 }
+
+//- Time Complexity: O(n) average.
+// Space Complexity: O(n) because the Set can store up to n elements.
